@@ -1,0 +1,15 @@
+{
+  "name": "healthcare-api-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node --env-file=.env src/index.js",
+    "submit": "node --env-file=.env src/index.js --submit",
+    "security:check": "node scripts/check-tracked-files.js"
+  }
+}
